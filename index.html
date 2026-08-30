@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>水瓶座 ♒ 9月感情運勢・盧恩占卜</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:       #F8F9FC;
+    --blue:     #3A6A9A;
+    --blue-lt:  #6A9ABE;
+    --silver:   #8A9ABE;
+    --mist:     #B8C8D8;
+    --gold:     #A88A50;
+    --ink:      #1A2A3A;
+    --ink-dim:  #4A6A7A;
+    --card-bg:  rgba(255,255,255,0.92);
+    --card-border: rgba(58,106,154,0.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:
+      radial-gradient(ellipse 800px 500px at 0% 0%, rgba(58,106,154,0.12), transparent 55%),
+      radial-gradient(ellipse 600px 600px at 100% 30%, rgba(106,154,190,0.1), transparent 55%),
+      radial-gradient(ellipse 500px 400px at 45% 100%, rgba(168,200,216,0.1), transparent 55%),
+      var(--bg);
+    color:var(--ink);
+    font-family:'Noto Sans TC',sans-serif;
+    line-height:2;
+    overflow-x:hidden;
+  }
+  .container{max-width:760px;margin:0 auto;padding:0 28px;}
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+  .reveal{animation:fadeUp 1s cubic-bezier(.2,.7,.3,1) both;animation-play-state:paused;}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .floaty{position:fixed;pointer-events:none;z-index:0;opacity:0.1;animation:float var(--d) ease-in-out infinite;}
+  @keyframes twinkle{0%,100%{opacity:0;transform:scale(0.5)}50%{opacity:var(--op);transform:scale(1)}}
+  .star{position:fixed;border-radius:50%;background:var(--blue);pointer-events:none;z-index:0;animation:twinkle var(--d) ease-in-out infinite;}
+
+  /* HERO */
+  header.hero{position:relative;text-align:center;padding:96px 24px 80px;overflow:hidden;}
+  .hero-deco{position:absolute;top:50%;left:50%;transform:translate(-50%,-54%);width:520px;height:520px;opacity:0.07;z-index:0;}
+  .hero-content{position:relative;z-index:1;}
+  .eyebrow{font-size:12.5px;letter-spacing:0.44em;color:var(--blue);font-weight:700;margin-bottom:20px;text-transform:uppercase;}
+  .hero h1{
+    font-family:'Noto Serif TC',serif;font-weight:900;
+    font-size:clamp(38px,7.5vw,62px);line-height:1.2;
+    background:linear-gradient(135deg,var(--ink) 0%,var(--blue) 50%,var(--blue-lt) 100%);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+    margin-bottom:10px;
+  }
+  .hero .sub{font-family:'Noto Serif TC',serif;font-size:clamp(17px,3vw,22px);color:var(--ink-dim);margin-bottom:28px;}
+  .hero p.lede{max-width:540px;margin:0 auto;font-size:16px;color:var(--ink-dim);line-height:2.1;}
+  .blue-line{width:100px;height:1.5px;margin:30px auto;background:linear-gradient(90deg,transparent,var(--blue),var(--mist),transparent);border-radius:2px;}
+  .scroll-hint{font-size:12px;letter-spacing:0.28em;color:var(--blue);opacity:0.65;margin-top:8px;}
+  .scroll-hint svg{display:block;margin:10px auto 0;animation:bob 2s ease-in-out infinite;}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+  /* SECTION */
+  section{position:relative;padding:58px 0;z-index:1;}
+  .section-title{font-family:'Noto Serif TC',serif;font-weight:700;font-size:clamp(21px,3.8vw,27px);text-align:center;margin-bottom:12px;color:var(--ink);}
+  .section-sub{text-align:center;color:var(--ink-dim);font-size:14.5px;max-width:480px;margin:0 auto 44px;}
+  .divider{width:56px;height:1px;margin:0 auto 44px;background:linear-gradient(90deg,transparent,var(--blue),transparent);}
+
+  /* CORE BANNER */
+  .core-banner{
+    background:linear-gradient(135deg,rgba(58,106,154,0.08),rgba(106,154,190,0.06));
+    border-radius:26px;padding:38px 34px;text-align:center;
+    border:1px solid rgba(58,106,154,0.18);
+    box-shadow:0 8px 28px -15px rgba(58,106,154,0.15);
+  }
+  .core-banner .b-icon{font-size:36px;display:block;margin-bottom:16px;}
+  .core-banner h3{font-family:'Noto Serif TC',serif;font-size:20px;color:var(--blue);margin-bottom:14px;}
+  .core-banner p{color:var(--ink-dim);font-size:15.5px;max-width:500px;margin:0 auto;}
+
+  /* RUNE CARDS */
+  .card-grid{display:flex;flex-direction:column;gap:24px;}
+  .oracle-card{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:22px;padding:30px 28px;
+    box-shadow:0 10px 34px -18px rgba(58,106,154,0.14);
+    transition:transform .3s,box-shadow .3s,border-color .3s;
+  }
+  .oracle-card:hover{transform:translateY(-4px);box-shadow:0 20px 44px -18px rgba(58,106,154,0.2);border-color:rgba(58,106,154,0.3);}
+  .card-top{display:flex;align-items:center;gap:15px;margin-bottom:14px;}
+  .card-glyph{
+    width:52px;height:52px;min-width:52px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;color:white;
+  }
+  .g-blue{background:linear-gradient(135deg,var(--blue-lt),var(--blue));}
+  .g-gold{background:linear-gradient(135deg,#C8A860,var(--gold));color:#1A2A3A;}
+  .g-mist{background:linear-gradient(135deg,var(--mist),var(--silver));color:#1A2A3A;}
+  .card-name{font-family:'Noto Serif TC',serif;font-weight:700;font-size:18px;color:var(--ink);}
+  .card-tag{display:inline-block;margin-top:4px;font-size:11.5px;padding:3px 10px;border-radius:999px;font-weight:700;}
+  .tag-up{background:rgba(58,106,154,0.12);color:#2A5A8A;}
+  .card-body{color:var(--ink-dim);font-size:15px;}
+
+  /* SNS BOX */
+  .sns-box{
+    background:linear-gradient(135deg,rgba(58,106,154,0.08),rgba(168,200,216,0.08));
+    border-radius:26px;padding:40px 34px;
+    border:1px solid rgba(58,106,154,0.16);
+    box-shadow:0 8px 28px -15px rgba(58,106,154,0.12);
+  }
+  .sns-box h3{font-family:'Noto Serif TC',serif;font-size:20px;color:var(--blue);margin-bottom:18px;text-align:center;}
+  .sns-list{display:flex;flex-direction:column;gap:14px;}
+  .sns-item{
+    background:white;border:1px solid rgba(58,106,154,0.15);
+    border-radius:14px;padding:16px 20px;
+    display:flex;gap:14px;align-items:flex-start;
+    box-shadow:0 4px 14px -8px rgba(58,106,154,0.1);
+  }
+  .sns-icon{font-size:22px;min-width:28px;}
+  .sns-text h4{font-family:'Noto Serif TC',serif;font-size:15px;color:var(--ink);margin-bottom:4px;}
+  .sns-text p{font-size:13.5px;color:var(--ink-dim);line-height:1.85;}
+
+  /* SITUATIONS */
+  .situation-list{display:flex;flex-direction:column;gap:32px;}
+  .situation{
+    background:var(--card-bg);border-radius:22px;padding:34px 30px;
+    border:1px solid var(--card-border);
+    border-left:4px solid var(--blue);
+    box-shadow:0 8px 28px -15px rgba(58,106,154,0.12);
+  }
+  .s2{border-left-color:var(--blue-lt);}
+  .s3{border-left-color:var(--gold);}
+  .sit-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:0.1em;padding:3px 13px;border-radius:999px;margin-bottom:13px;}
+  .s1 .sit-tag{background:rgba(58,106,154,0.12);color:#2A5A8A;}
+  .s2 .sit-tag{background:rgba(106,154,190,0.12);color:#3A6A8A;}
+  .s3 .sit-tag{background:rgba(168,138,80,0.12);color:#7A5A20;}
+  .situation h3{font-family:'Noto Serif TC',serif;font-weight:700;font-size:19px;margin-bottom:13px;color:var(--ink);}
+  .situation p{color:var(--ink-dim);font-size:15px;}
+  .pain-tag{
+    display:inline-block;background:rgba(58,106,154,0.08);
+    border-left:3px solid var(--blue);border-radius:0 8px 8px 0;
+    padding:10px 16px;margin:12px 0;font-size:14px;
+    color:var(--ink-dim);font-style:italic;width:100%;
+  }
+
+  /* TIPS */
+  .tips-list{display:flex;flex-direction:column;gap:18px;}
+  .tip-row{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:18px;padding:22px 24px;
+    display:flex;gap:16px;align-items:flex-start;
+    box-shadow:0 6px 20px -14px rgba(58,106,154,0.1);
+  }
+  .tip-dot{
+    width:36px;height:36px;min-width:36px;border-radius:50%;
+    background:linear-gradient(135deg,var(--blue),var(--blue-lt));
+    display:flex;align-items:center;justify-content:center;
+    font-size:16px;
+  }
+  .tip-text h4{font-family:'Noto Serif TC',serif;font-size:16px;color:var(--ink);margin-bottom:6px;}
+  .tip-text p{color:var(--ink-dim);font-size:14.5px;}
+
+  /* QUOTE */
+  .quote-box{
+    background:var(--card-bg);border-radius:22px;padding:44px 36px;
+    text-align:center;border:1px solid var(--card-border);
+    box-shadow:0 8px 28px -15px rgba(58,106,154,0.12);
+  }
+  .quote-box .qm{font-family:'Noto Serif TC',serif;font-size:52px;color:var(--blue);opacity:0.3;line-height:0.5;display:block;margin-bottom:16px;}
+  .quote-box p{font-family:'Noto Serif TC',serif;font-size:17.5px;color:var(--ink);max-width:500px;margin:0 auto;line-height:2.1;}
+
+  /* 199 BLOCK */
+  .price-block{
+    background:linear-gradient(135deg,#1A3A5A,var(--blue));
+    border-radius:26px;padding:44px 36px;text-align:center;
+    position:relative;overflow:hidden;
+    box-shadow:0 20px 50px -20px rgba(58,106,154,0.4);
+  }
+  .price-block::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 80% 20%,rgba(168,200,216,0.2),transparent 50%),
+               radial-gradient(circle at 20% 80%,rgba(168,138,80,0.12),transparent 50%);
+  }
+  .price-inner{position:relative;z-index:1;}
+  .price-tag{display:inline-block;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.25);border-radius:999px;padding:6px 20px;font-size:13px;font-weight:700;letter-spacing:0.15em;color:white;margin-bottom:20px;}
+  .price-block h2{font-family:'Noto Serif TC',serif;font-weight:900;font-size:clamp(22px,4vw,30px);color:white;margin-bottom:14px;}
+  .price-amount{font-family:'Noto Serif TC',serif;font-size:clamp(44px,8vw,64px);font-weight:900;color:#D8EAF8;line-height:1;margin:20px 0 10px;}
+  .price-amount span{font-size:0.5em;vertical-align:top;margin-top:12px;display:inline-block;}
+  .price-block p{color:rgba(255,255,255,0.88);font-size:15.5px;max-width:460px;margin:0 auto 28px;}
+  .price-cta{
+    display:inline-block;background:white;
+    color:var(--blue);font-family:'Noto Serif TC',serif;font-weight:700;
+    font-size:16px;padding:14px 36px;border-radius:999px;
+    text-decoration:none;transition:transform .2s,box-shadow .2s;
+    box-shadow:0 8px 24px -8px rgba(26,58,90,0.3);
+  }
+  .price-cta:hover{transform:translateY(-2px);box-shadow:0 14px 30px -8px rgba(26,58,90,0.38);}
+  .price-note{margin-top:18px;font-size:13px;color:rgba(255,255,255,0.6);}
+
+  /* CTA */
+  .cta-section{padding:70px 0 100px;}
+  .cta-header{text-align:center;margin-bottom:44px;}
+  .cta-eyebrow{font-size:12.5px;letter-spacing:0.35em;color:var(--blue);font-weight:700;margin-bottom:14px;text-transform:uppercase;display:block;}
+  .cta-header h2{font-family:'Noto Serif TC',serif;font-weight:700;font-size:clamp(21px,3.8vw,28px);color:var(--ink);margin-bottom:13px;}
+  .cta-header p{color:var(--ink-dim);font-size:15px;max-width:460px;margin:0 auto;}
+  .cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:32px;}
+  .cta-opt{
+    background:var(--card-bg);border:1px solid var(--card-border);
+    border-radius:20px;padding:26px 22px;text-align:center;
+    box-shadow:0 6px 22px -14px rgba(58,106,154,0.12);
+    transition:transform .3s,box-shadow .3s,border-color .3s;
+  }
+  .cta-opt:hover{transform:translateY(-4px);box-shadow:0 16px 36px -16px rgba(58,106,154,0.2);border-color:rgba(58,106,154,0.3);}
+  .cta-opt .icon{font-size:26px;display:block;margin-bottom:11px;}
+  .cta-opt h3{font-family:'Noto Serif TC',serif;font-size:16px;color:var(--ink);margin-bottom:9px;}
+  .cta-opt p{font-size:13px;color:var(--ink-dim);margin-bottom:16px;line-height:1.8;}
+  .line-btn{
+    display:inline-flex;align-items:center;gap:6px;padding:8px 20px;
+    background:linear-gradient(135deg,var(--blue),var(--blue-lt));
+    color:white;font-weight:700;border-radius:999px;font-size:13.5px;
+    text-decoration:none;transition:opacity .2s,transform .2s;
+  }
+  .line-btn:hover{opacity:0.85;transform:translateY(-1px);}
+  .cta-note{
+    text-align:center;background:rgba(58,106,154,0.06);
+    border:1px solid rgba(58,106,154,0.15);
+    border-radius:14px;padding:20px 24px;color:var(--ink-dim);font-size:14px;
+  }
+
+  footer{text-align:center;padding:40px 24px 60px;font-size:12.5px;color:rgba(58,106,154,0.4);letter-spacing:0.08em;}
+
+  @media(max-width:600px){
+    .hero{padding:80px 20px 64px;}
+    .cta-grid{grid-template-columns:1fr;}
+    .situation,.oracle-card{padding:24px 18px;}
+    .price-block{padding:36px 22px;}
+    .quote-box{padding:32px 22px;}
+  }
+</style>
+</head>
+<body>
+
+<script>
+  const stars=[
+    {top:'5%',left:'4%',size:2,d:'6s',op:0.4},
+    {top:'14%',left:'88%',size:1.5,d:'8s',op:0.35},
+    {top:'30%',left:'2%',size:2.5,d:'5s',op:0.3},
+    {top:'50%',left:'95%',size:2,d:'7s',op:0.35},
+    {top:'68%',left:'4%',size:1.5,d:'9s',op:0.3},
+    {top:'82%',left:'92%',size:2,d:'6s',op:0.35},
+  ];
+  const floaties=[
+    {top:'7%',left:'4%',size:18,d:'8s',e:'✨'},
+    {top:'28%',left:'92%',size:14,d:'10s',e:'🌊'},
+    {top:'62%',left:'3%',size:16,d:'9s',e:'💫'},
+    {top:'82%',left:'91%',size:14,d:'7s',e:'✨'},
+  ];
+  document.addEventListener('DOMContentLoaded',()=>{
+    stars.forEach((s,i)=>{
+      const el=document.createElement('div');
+      el.className='star';
+      el.style.cssText=`top:${s.top};left:${s.left};width:${s.size}px;height:${s.size}px;--d:${s.d};--op:${s.op};animation-delay:${i*0.9}s`;
+      document.body.appendChild(el);
+    });
+    floaties.forEach((f,i)=>{
+      const el=document.createElement('div');
+      el.className='floaty';
+      el.style.cssText=`top:${f.top};left:${f.left};font-size:${f.size}px;--d:${f.d};animation-delay:${i*1.8}s`;
+      el.textContent=f.e;
+      document.body.appendChild(el);
+    });
+  });
+</script>
+
+<header class="hero">
+  <svg class="hero-deco" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="95" fill="none" stroke="#3A6A9A" stroke-width="1.2"/>
+    <circle cx="100" cy="100" r="78" fill="none" stroke="#6A9ABE" stroke-width="0.8" stroke-dasharray="4 6"/>
+    <circle cx="100" cy="100" r="60" fill="none" stroke="#B8C8D8" stroke-width="1"/>
+    <circle cx="100" cy="100" r="42" fill="none" stroke="#3A6A9A" stroke-width="0.6" stroke-dasharray="2 5"/>
+    <circle cx="100" cy="100" r="24" fill="none" stroke="#6A9ABE" stroke-width="0.8"/>
+    <path d="M20,90 Q40,75 60,90 Q80,105 100,90 Q120,75 140,90 Q160,105 180,90" fill="none" stroke="#3A6A9A" stroke-width="0.9" opacity="0.5"/>
+    <path d="M20,110 Q40,95 60,110 Q80,125 100,110 Q120,95 140,110 Q160,125 180,110" fill="none" stroke="#6A9ABE" stroke-width="0.7" opacity="0.4"/>
+  </svg>
+  <div class="hero-content reveal">
+    <div class="eyebrow">September Rune Reading · 2026</div>
+    <h1>♒ 水瓶座</h1>
+    <div class="sub">9月感情運勢｜盧恩符文解析</div>
+    <div class="blue-line"></div>
+    <p class="lede">Jera 說時機終於到了——這個9月，等待已久的感情能量開始收穫。Dagaz 說一個轉化點正在來臨，而那個讓你感覺不一樣的人，很可能是你早就認識的人。水瓶座，故人重逢，往往比初見更讓人心動。</p>
+    <div class="scroll-hint">
+      往下看，牌說了什麼
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3A6A9A" stroke-width="1.8"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- CORE BANNER -->
+  <section id="keynote">
+    <div class="core-banner reveal">
+      <span class="b-icon">🌊</span>
+      <h3>這個月的核心：故人重逢，時機到了，在社群上主動出現</h3>
+      <p>Jera 說積累夠久了、時機終於到了。Uruz 說你這個月的能量和行動力回來了。Dagaz 說一個轉化點正在來——這個9月，感情能量的焦點很可能是一個你早就認識的人，不是新來的陌生人。可能是失聯一段時間的舊朋友、一直在你社群裡卻沒有進一步互動的人、或者一個你們之間有些什麼但一直沒說清楚的人。Nauthiz 說你心裡有個真實的渴望，而這個月，在自媒體和社群軟體上多點互動，是最低成本、最自然的靠近方式。</p>
+    </div>
+  </section>
+
+  <!-- RUNE CARDS -->
+  <section id="cards">
+    <h2 class="section-title">這次的牌陣</h2>
+    <p class="section-sub">四張牌說出水瓶座9月感情能量的真實樣貌。</p>
+    <div class="divider"></div>
+
+    <div class="card-grid">
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-gold">ᛃ</div>
+          <div>
+            <div class="card-name">Jera 豐收・時機</div>
+            <span class="card-tag tag-up">盧恩・正位・主牌</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Jera 是豐收和時機的符文，代表一段長期積累之後的收穫時刻終於來了。這不是突然冒出來的機會，而是你之前做的一切——每一次相遇、每一次對話、每一個你放在心裡沒說出口的感受——這個月開始有了結果。Jera 說的「故人」不是隨機的，而是你們之間的緣分已經積累到了可以收穫的程度。這個月不要再等，是時候讓對方知道你還在。
+        </div>
+      </article>
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-blue">ᚢ</div>
+          <div>
+            <div class="card-name">Uruz 野牛・行動力</div>
+            <span class="card-tag tag-up">盧恩・正位</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Uruz 說你這個月的能量和行動力都回來了——那個拖拖拉拉、不確定要不要行動的水瓶座不見了，這個月的你有力氣去做你想做的事。在感情上，Uruz 說你有能量主動出現、主動互動、主動讓對方感受到你的存在。不需要一次衝到底，先從社群上的一個互動開始，你會發現對方的反應比你預期的更溫暖。
+        </div>
+      </article>
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-gold">ᛞ</div>
+          <div>
+            <div class="card-name">Dagaz 黎明・轉化</div>
+            <span class="card-tag tag-up">盧恩・正位</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Dagaz 是黎明和轉化的符文，說的是一個循環正在結束、另一個正在開始。這個月對水瓶座來說是一個感情上的轉化點——可能是之前一直卡著的關係突然有了進展，可能是一個你以為已經結束的緣分重新出現在你面前。Dagaz 說不管這個轉化是什麼形式，它帶來的是光明，不是混亂。讓它自然發生，不要因為害怕改變而抗拒它。
+        </div>
+      </article>
+
+      <article class="oracle-card reveal">
+        <div class="card-top">
+          <div class="card-glyph g-mist">ᚾ</div>
+          <div>
+            <div class="card-name">Nauthiz 需求・渴望</div>
+            <span class="card-tag tag-up">盧恩・正位</span>
+          </div>
+        </div>
+        <div class="card-body">
+          Nauthiz 說你心裡有一個真實而深層的渴望——被真正理解、被認真對待、有一段真實的連結，而不只是表面的互動。水瓶座很習慣假裝自己不需要這些，但 Nauthiz 說這個月這份渴望沒辦法再被壓下去了。它會推著你去行動，讓你在某個瞬間說出你平時不說的話，或者做出平時不做的主動。這不是衝動，而是你內心真實需求在說話。
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SNS BOX -->
+  <section id="sns">
+    <h2 class="section-title">這個月在社群上主動出現</h2>
+    <p class="section-sub">Jera 說時機到了，Uruz 說你有能量行動——在社群軟體上靠近對方，是這個月最自然的方式。</p>
+    <div class="divider"></div>
+
+    <div class="sns-box reveal">
+      <h3>📱 五個在社群上靠近對方的方式</h3>
+      <div class="sns-list">
+        <div class="sns-item">
+          <span class="sns-icon">❤️</span>
+          <div class="sns-text">
+            <h4>點讚他的限動或貼文</h4>
+            <p>不需要說任何話，一個讚就是一個「我有在看你」的訊號。水瓶座很擅長用最小的動作傳遞最多的意思——這個月從這裡開始，比突然傳訊息更自然。</p>
+          </div>
+        </div>
+        <div class="sns-item">
+          <span class="sns-icon">💬</span>
+          <div class="sns-text">
+            <h4>回覆他的限動，說一句真心話</h4>
+            <p>不是「哈哈」或「讚」，而是一句讓他感覺你真的有在看、有在想的回覆。比如「這個地方我也很喜歡」或「你這句話說得很準」。Uruz 說你有能量主動，這個月讓它派上用場。</p>
+          </div>
+        </div>
+        <div class="sns-item">
+          <span class="sns-icon">📲</span>
+          <div class="sns-text">
+            <h4>傳一個讓他想到你的連結或貼文</h4>
+            <p>Jera 說緣分是積累的。傳一個「這讓我想到你之前說的話」的連結，是讓對方知道「你在我腦袋裡」的最自然方式，也不會讓人感覺突然或有壓力。</p>
+          </div>
+        </div>
+        <div class="sns-item">
+          <span class="sns-icon">🎯</span>
+          <div class="sns-text">
+            <h4>在你的社群上發一個他會有共鳴的內容</h4>
+            <p>不一定要直接找他，你自己發出去的內容也是一種訊號。Dagaz 說轉化點有時候是對方先主動來找你——你只需要讓自己在他的視野裡繼續出現。</p>
+          </div>
+        </div>
+        <div class="sns-item">
+          <span class="sns-icon">☕</span>
+          <div class="sns-text">
+            <h4>從線上互動延伸到「要不要出來喝個東西」</h4>
+            <p>Nauthiz 說你心裡有個渴望是想要真實的連結，而不只是社群上的互動。這個月如果感覺時機對了，從線上的一個互動說「有機會出來喝東西嗎」——Jera 說時機到了，不要讓它又錯過。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SITUATIONS -->
+  <section id="situations">
+    <h2 class="section-title">你的9月</h2>
+    <p class="section-sub">找到你的狀態，看看這個月的能量對你說了什麼。</p>
+    <div class="divider"></div>
+
+    <div class="situation-list">
+
+      <div class="situation s1 reveal">
+        <span class="sit-tag">✦ 目前單身</span>
+        <h3>那個認識很久的人，這個月可能是關鍵</h3>
+        <p>Jera 說這個月感情的機會來自「積累」——不是新認識的陌生人，而是一個你早就認識的人，這個月的緣分到了。你的社群裡有沒有一個人，你偶爾會看他的限動、偶爾會想到他說過的話，但你們之間的互動一直維持在一個「還不算太熟但也不算陌生」的距離？那個人很可能就是這個月 Jera 在說的人。</p>
+        <div class="pain-tag">「我們認識這麼久了，但好像就是差那麼一步——這個距離怎麼跨？」</div>
+        <p>Uruz 說你這個月的能量足夠讓你主動一點。Nauthiz 說你心裡其實很渴望有真實的連結，但水瓶座的本能是假裝不在意、假裝隨便都好。這個月試著讓那份渴望說話——在社群上多互動幾次，讓對方感覺到你的存在，然後讓 Dagaz 的轉化點帶著你們自然地往前走。不需要一次到位，先讓彼此的距離縮短一點點就夠了。</p>
+      </div>
+
+      <div class="situation s2 reveal">
+        <span class="sit-tag">🌿 有交往對象</span>
+        <h3>你有一些需求一直沒有說出口，這個月說清楚</h3>
+        <p>Nauthiz 說你在這段關係裡有一些深層的需求一直沒有被滿足——可能是你希望對方更理解你的想法、更認真對待你說的話、或者你覺得你們的連結慢慢變成了表面的相處，少了那種「真正懂彼此」的感覺。水瓶座很擅長把這些感受壓下去，告訴自己「這樣也好」或「不重要」，但 Nauthiz 說它沒有消失，它只是在裡面積累著。</p>
+        <div class="pain-tag">「我說了什麼，但他好像沒有真的聽進去。我不說，他就更不知道了。」</div>
+        <p>Jera 說這個月是讓這些積累的感受說出口的好時機——不是抱怨，而是讓對方真正看見你在這段關係裡的樣子。Dagaz 說說清楚之後，這段關係可以進入一個新的、更真實的狀態。Uruz 說你有能量去做這件事，不要再等了。說出來之前先問自己：你最想讓對方理解的那一件事是什麼？從那裡開始。</p>
+      </div>
+
+      <div class="situation s3 reveal">
+        <span class="sit-tag">💛 有結婚對象／已婚</span>
+        <h3>長期關係裡，這個月有一個讓彼此重新靠近的機會</h3>
+        <p>Jera 說的「豐收」在長期關係裡說的是：你們一起走了這麼長的路，這個月有機會重新感受到當初為什麼在一起的那份感覺。Dagaz 說一個轉化點正在來——可能是一次意外的好好說話、可能是一件小事讓你重新看見對方的某個面向、可能是你們久違地做了一件讓彼此都很開心的事。</p>
+        <div class="pain-tag">「我們在一起這麼久了，但好像越來越像室友多過情人——這種感覺怎麼改變？」</div>
+        <p>Nauthiz 說你心裡有個渴望是想要讓這段關係重新有溫度，而不只是維持現狀。這個月不需要大改變，試著做一件小事：傳一個讓對方知道你在想他的訊息、或者說一句你很久沒說的話。Uruz 說你有能量去做這件事，Jera 說長期的感情最值得好好維持——讓這個月的轉化點，成為你們重新靠近的起點。</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips">
+    <h2 class="section-title">這個月的四個提醒</h2>
+    <p class="section-sub">讓 Jera 的時機真正發揮作用，這四件事幫你走得更穩。</p>
+    <div class="divider"></div>
+
+    <div class="tips-list reveal">
+      <div class="tip-row">
+        <div class="tip-dot">🎯</div>
+        <div class="tip-text">
+          <h4>不要假裝不在意</h4>
+          <p>水瓶座最容易用「隨便都好」來保護自己。但 Nauthiz 說你心裡是有渴望的。這個月試著讓自己的在意說話，而不是把它壓下去假裝不存在。</p>
+        </div>
+      </div>
+      <div class="tip-row">
+        <div class="tip-dot">📱</div>
+        <div class="tip-text">
+          <h4>在社群上多一點互動</h4>
+          <p>Jera 說緣分需要被灌溉。對那個讓你感覺不一樣的人，這個月在社群上多點讚、多回覆、多讓他看見你——讓對方知道你還在，而且你在注意他。</p>
+        </div>
+      </div>
+      <div class="tip-row">
+        <div class="tip-dot">🌅</div>
+        <div class="tip-text">
+          <h4>讓轉化點自然發生</h4>
+          <p>Dagaz 說這個月有一個轉化點會來，但它不一定是你計畫好的那種。保持開放，讓它自然地出現——不要因為「這不是我預期的」就把它推開。</p>
+        </div>
+      </div>
+      <div class="tip-row">
+        <div class="tip-dot">🌱</div>
+        <div class="tip-text">
+          <h4>相信積累是有意義的</h4>
+          <p>Jera 說收穫來自積累。你之前做的那些——每次相遇、每次對話、每個你放在心裡的感受——都不是白費的。這個月，讓它們開始結果。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section id="quote">
+    <div class="quote-box reveal">
+      <span class="qm">"</span>
+      <p>水瓶座，你習慣用「我不需要」來保護自己，但 Nauthiz 說你心裡一直知道你需要什麼。這個9月，讓那個故人重新出現在你的生命裡——Jera 說，時機到了，不要讓它又悄悄離開。</p>
+    </div>
+  </section>
+
+  <!-- 199 BLOCK -->
+  <section id="price">
+    <div class="price-block reveal">
+      <div class="price-inner">
+        <div class="price-tag">✦ 第一次體驗限定</div>
+        <h2>麵包學長初次檢測</h2>
+        <div class="price-amount"><span>NT$</span>199</div>
+        <p>不確定那個故人是不是真的有緣分？想知道社群上的互動值不值得繼續？麵包學長初次檢測幫你快速看清楚現在的感情能量，找到最適合你的下一步。</p>
+        <a class="price-cta" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">留言「199」立即報名</a>
+        <div class="price-note">私訊麵包學長 LINE @423hhxdn，留言「199」即可報名</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-header reveal">
+      <span class="cta-eyebrow">✦ 讓故人的緣分更清晰</span>
+      <h2>占卜幫你確認這段緣分值不值得繼續</h2>
+      <p>當你知道這段積累的感情能量在哪裡、這個故人的緣分深不深，你才能放心地踏出那一步。</p>
+    </div>
+
+    <div class="cta-grid reveal">
+      <div class="cta-opt">
+        <span class="icon">🔮</span>
+        <h3>盧恩符文占卜</h3>
+        <p>想知道那個故人對你的真實想法？想了解這段緣分的能量是不是雙向的？盧恩幫你看清楚。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="cta-opt">
+        <span class="icon">⭐</span>
+        <h3>紫微斗數合盤</h3>
+        <p>想深入看兩人的緣分深淺、命盤契合度？合盤幫你確認這個故人值不值得你認真對待。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="cta-opt">
+        <span class="icon">💰</span>
+        <h3>金錢靈氣體驗</h3>
+        <p>想讓自己的整體能量更好、在社群上更有吸引力？金錢靈氣幫你把能量補滿，讓好的緣分更容易流進來。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+      <div class="cta-opt">
+        <span class="icon">🌀</span>
+        <h3>奇門遁甲・開桃花</h3>
+        <p>想讓那個故人更主動靠近你？順應天地氣息調整能量，讓宇宙幫你把積累的緣分推一把。</p>
+        <a class="line-btn" href="https://line.me/ti/p/~423hhxdn" target="_blank" rel="noopener">私訊了解</a>
+      </div>
+    </div>
+
+    <div class="cta-note reveal">
+      📣 9月集體體驗冥想活動即將登場，特別適合這個月需要沉澱、讓故人緣分清晰化的水瓶座，名額有限，歡迎隨時私訊詢問。
+    </div>
+  </div>
+</section>
+
+<footer>
+  ♒ Aquarius Love Reading · Rune × September 2026
+</footer>
+
+<script>
+  const observer=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting) e.target.style.animationPlayState='running';});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
